@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://ishan.dev/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ishan.dev/images/og-image.jpg</image:loc>
+      <image:title>ISHAN.DEV — Full-Stack Developer &amp; Software Engineer</image:title>
+      <image:caption>Editorial portfolio banner for Ishan R, full-stack developer and B.Tech Mechatronics Engineering student at Puducherry Technological University.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ishan.dev/images/ishan-portrait.webp</image:loc>
+      <image:title>Ishan R Studio Portrait</image:title>
+      <image:caption>Black and white studio portrait of Ishan R.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ishan.dev/images/salary-tracker-card.webp</image:loc>
+      <image:title>Salary Tracker (WorkTrack) UI Mockup</image:title>
+      <image:caption>UI design mockup for the Salary Tracker React and Tailwind CSS web application.</image:caption>
+    </image:image>
+  </url>
+</urlset>

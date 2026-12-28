@@ -1,0 +1,24 @@
+{
+  "name": "ISHAN.DEV — Full-Stack Developer & Software Engineer",
+  "short_name": "ISHAN.DEV",
+  "description": "Portfolio of Ishan R — B.Tech Mechatronics Engineering student at Puducherry Technological University and full-stack developer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================
+   ISHAN.DEV — Editorial Portfolio Design Tokens & Ionic Overrides
+   ========================================================= */
+
+:root {
+  --bg: #090909;
+  --surface: #111111;
+  --surface-elevated: #161616;
+  --text: #F4F1EB;
+  --muted: #999999;
+  --border: #242424;
+  --accent: #FF493D;
+  --accent-dark: #E0392E;
+
+  /* Ionic Framework theme overrides (flat editorial, no mobile chrome) */
+  --ion-background-color: #090909;
+  --ion-background-color-rgb: 9, 9, 9;
+  --ion-text-color: #F4F1EB;
+  --ion-text-color-rgb: 244, 241, 235;
+  --ion-color-primary: #FF493D;
+  --ion-color-primary-rgb: 255, 73, 61;
+  --ion-color-primary-contrast: #090909;
+  --ion-color-primary-contrast-rgb: 9, 9, 9;
+  --ion-color-primary-shade: #e04036;
+  --ion-color-primary-tint: #ff5b50;
+  --ion-color-medium: #999999;
+  --ion-color-dark: #090909;
+  --ion-color-light: #F4F1EB;
+  --ion-font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --ion-grid-padding: 0px;
+  --ion-grid-column-padding: 0px;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    min-height: 100vh;
+    position: static;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--bg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Custom editorial utility styles */
+.font-display-tight {
+  font-family: 'Bebas Neue', 'Archivo Black', Impact, sans-serif;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+}
+
+.section-label {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hairline-t {
+  border-top: 1px solid var(--border);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--border);
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 9999;
+  background: var(--accent);
+  color: var(--bg);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Subtle architectural grid texture for module preview panels */
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(244, 241, 235, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 241, 235, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Lightweight GPU-composited motion keyframes */
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.9deg);
+  }
+}
+
+@keyframes rbShine {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+@keyframes rbMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.rb-shiny-text {
+  background: linear-gradient(
+    115deg,
+    #8F8C86 0%,
+    #8F8C86 38%,
+    #F4F1EB 50%,
+    #8F8C86 62%,
+    #8F8C86 100%
+  );
+  background-size: 240% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rbShine 5.5s linear infinite;
+}
+
+.rb-marquee-track {
+  animation: rbMarquee 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-slow-spin {
+  animation: slowSpin 42s linear infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 7.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-slow-spin,
+  .animate-gentle-float,
+  .rb-shiny-text,
+  .rb-marquee-track {
+    animation: none !important;
+  }
+
+  .rb-shiny-text {
+    color: #999999;
+    background: none;
+  }
+}
+
+/* =========================================================
+   Ionic Component Customizations — Editorial Override
+   ========================================================= */
+
+/* IonButton overrides */
+ion-button.ishan-btn-primary {
+  --background: #FF493D;
+  --background-hover: #E0392E;
+  --background-activated: #CC3126;
+  --color: #090909;
+  --border-radius: 0px;
+  --box-shadow: none;
+  --padding-start: 24px;
+  --padding-end: 24px;
+  --padding-top: 14px;
+  --padding-bottom: 14px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  height: auto;
+  margin: 0;
+}
+
+ion-button.ishan-btn-outline {
+  --background: transparent;
+  --background-hover: rgba(244, 241, 235, 0.08);
+  --background-activated: rgba(244, 241, 235, 0.12);
+  --color: #F4F1EB;
+  --border-color: #2E2E2E;
+  --border-style: solid;
+  --border-width: 1px;
+  --border-radius: 0px;
+  --box-shadow: none;
+  --padding-start: 24px;
+  --padding-end: 24px;
+  --padding-top: 14px;
+  --padding-bottom: 14px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  height: auto;
+  margin: 0;
+}
+
+ion-button.ishan-btn-coral-dark {
+  --background: #090909;
+  --background-hover: #1D1D1D;
+  --background-activated: #262626;
+  --color: #F4F1EB;
+  --border-radius: 0px;
+  --box-shadow: none;
+  --padding-start: 22px;
+  --padding-end: 22px;
+  --padding-top: 13px;
+  --padding-bottom: 13px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  height: auto;
+  margin: 0;
+}
+
+ion-button.ishan-btn-coral-outline {
+  --background: transparent;
+  --background-hover: rgba(9, 9, 9, 0.08);
+  --background-activated: rgba(9, 9, 9, 0.14);
+  --color: #090909;
+  --border-color: rgba(9, 9, 9, 0.6);
+  --border-style: solid;
+  --border-width: 1px;
+  --border-radius: 0px;
+  --box-shadow: none;
+  --padding-start: 20px;
+  --padding-end: 20px;
+  --padding-top: 13px;
+  --padding-bottom: 13px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  height: auto;
+  margin: 0;
+}
+
+/* IonChip overrides — monochrome sharp editorial chips */
+ion-chip.ishan-chip {
+  --background: transparent;
+  --color: #D9D5CE;
+  border: 1px solid #2A2A2A;
+  border-radius: 0px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  height: auto;
+  min-height: 28px;
+  margin: 0;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+ion-chip.ishan-chip:hover {
+  border-color: #FF493D;
+  color: #F4F1EB;
+  background-color: rgba(255, 73, 61, 0.08);
+}
+
+/* IonBadge overrides */
+ion-badge.ishan-badge {
+  --background: #171717;
+  --color: #FF493D;
+  border: 1px solid #2C2C2C;
+  border-radius: 0px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+}
+
+/* IonCard compact (Other Projects) */
+ion-card.ishan-mini-card {
+  --background: #0D0D0D;
+  --color: #F4F1EB;
+  margin: 0;
+  border-radius: 0px;
+  box-shadow: none;
+  border: 1px solid #242424;
+  height: 100%;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+ion-card.ishan-mini-card:hover {
+  border-color: #FF493D;
+  transform: translateY(-2px);
+}
+
+/* IonModal overrides */
+ion-modal.ishan-modal {
+  --background: #0D0D0D;
+  --border-radius: 0px;
+  --width: min(940px, 94vw);
+  --height: min(88vh, 860px);
+  --box-shadow: 0 32px 90px rgba(0, 0, 0, 0.85);
+}
+
+ion-modal.ishan-modal::part(content) {
+  border: 1px solid #2A2A2A;
+  border-radius: 0px;
+  background: #0D0D0D;
+}
+
+ion-modal.ishan-modal::part(backdrop) {
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+/* IonAccordion overrides */
+ion-accordion-group.ishan-accordion-group {
+  border-top: 1px solid #242424;
+}
+
+ion-accordion.ishan-accordion {
+  background: transparent;
+  border-bottom: 1px solid #242424;
+}
+
+ion-accordion.ishan-accordion ion-item {
+  --background: transparent;
+  --color: #F4F1EB;
+  --padding-start: 0px;
+  --inner-padding-end: 0px;
+  --border-style: none;
+  --min-height: 60px;
+}
+
+/* IonToast overrides */
+ion-toast.ishan-toast {
+  --background: #090909;
+  --color: #F4F1EB;
+  --border-radius: 0px;
+  --border-width: 1px;
+  --border-style: solid;
+  --border-color: #FF493D;
+  --box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}

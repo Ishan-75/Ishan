@@ -1,0 +1,72 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3353 >>
+stream
+BT /F2 34 Tf 0.050 0.050 0.050 rg 1 0 0 1 48 737 Tm (Ishan) Tj ET
+BT /F2 11 Tf 0.300 0.290 0.270 rg 1 0 0 1 48 716 Tm (FULL-STACK DEVELOPER  |  MECHATRONICS ENGINEERING STUDENT) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 692 Tm (Puducherry, India  |  ishanrajavelu.official.75@gmail.com) Tj ET
+BT /F1 9 Tf 0.350 0.330 0.310 rg 1 0 0 1 48 677 Tm (github.com/Ishan-75) Tj ET
+q 0.950 0.240 0.190 RG .7 w 48 660 m 564 660 l S Q
+BT /F2 10 Tf 0.950 0.240 0.190 rg 1 0 0 1 48 635 Tm (PROFILE) Tj ET
+q 0.820 0.800 0.770 RG .7 w 48 627 m 564 627 l S Q
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 615 Tm (B.Tech Mechatronics Engineering student interested in full-stack development and practical software.) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 601 Tm (Builds across frontend interfaces, backend APIs, and database systems.) Tj ET
+BT /F2 10 Tf 0.950 0.240 0.190 rg 1 0 0 1 48 570 Tm (EDUCATION) Tj ET
+q 0.820 0.800 0.770 RG .7 w 48 562 m 564 562 l S Q
+BT /F2 11 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 550 Tm (B.Tech Mechatronics Engineering) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 534 Tm (Puducherry Technological University  |  Expected graduation: 2029) Tj ET
+BT /F2 10 Tf 0.950 0.240 0.190 rg 1 0 0 1 48 503 Tm (SELECTED PROJECTS) Tj ET
+q 0.820 0.800 0.770 RG .7 w 48 495 m 564 495 l S Q
+BT /F2 10 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 483 Tm (ShiftHorizon Attendance Management System) Tj ET
+BT /F1 8.5 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 468 Tm (React, FastAPI, SQLAlchemy  |  Offline attendance queue, synchronization, authentication, and reporting.) Tj ET
+BT /F2 10 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 450 Tm (FarmApp) Tj ET
+BT /F1 8.5 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 435 Tm (React, Vite, Python backend  |  Farm-to-market project with price breakdown and persistent cart modules.) Tj ET
+BT /F2 10 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 417 Tm (Salary Tracker / WorkTrack) Tj ET
+BT /F1 8.5 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 402 Tm (React and Tailwind CSS UI concept with login screens and a repository design mockup.) Tj ET
+BT /F1 8.5 Tf 0.350 0.330 0.310 rg 1 0 0 1 48 389 Tm (Node.js, Express.js, and PostgreSQL are the planned backend stack.) Tj ET
+BT /F2 10 Tf 0.950 0.240 0.190 rg 1 0 0 1 48 356 Tm (ADDITIONAL PROJECTS) Tj ET
+q 0.820 0.800 0.770 RG .7 w 48 348 m 564 348 l S Q
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 336 Tm (Bank Management System - Python, SQLite) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 320 Tm (File Organiser - Python, OS, Shutil) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 304 Tm (Mood Player - JavaScript) Tj ET
+BT /F2 10 Tf 0.950 0.240 0.190 rg 1 0 0 1 48 270 Tm (TECHNICAL SKILLS) Tj ET
+q 0.820 0.800 0.770 RG .7 w 48 262 m 564 262 l S Q
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 250 Tm (Programming: Python, JavaScript, HTML, CSS, C++) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 234 Tm (Frontend: React, Vite, Tailwind CSS) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 218 Tm (Backend: FastAPI, Node.js, Express.js) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 202 Tm (Data: SQLAlchemy, SQLite, MySQL, PostgreSQL) Tj ET
+BT /F1 9 Tf 0.120 0.120 0.120 rg 1 0 0 1 48 186 Tm (Tools: Git, GitHub, VS Code, Postman, Vercel) Tj ET
+q 0.950 0.240 0.190 RG .7 w 48 69 m 564 69 l S Q
+BT /F2 8 Tf 0.350 0.330 0.310 rg 1 0 0 1 48 49 Tm (ISHAN.DEV  |  github.com/Ishan-75) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3807
+%%EOF
