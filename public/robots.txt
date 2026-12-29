@@ -4,4 +4,4 @@ Allow: /
 # Disallow crawling raw duplicate source photos if kept in repo
 Disallow: /images/Ishan.jpeg
 
-Sitemap: https://ishan.dev/sitemap.xml
+Sitemap: https://ishan-two.vercel.app/sitemap.xml
